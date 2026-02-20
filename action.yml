@@ -1,0 +1,25 @@
+name: 'Markdown Confluence Sync'
+description: 'Sync markdown files to Confluence Cloud pages with GitHub Flavored Markdown support'
+author: 'Luis Alberto Valencia Avellaneda'
+branding:
+  icon: upload-cloud
+  color: blue
+inputs:
+  from:
+    description: Path to the markdown file. Relative to root of repository
+    required: true
+  to:
+    description: The page ID in confluence
+    required: true
+  cloud:
+    description: Atlassian Cloud ID
+    required: true
+  user:
+    description: Username of the token user
+    required: true
+  token:
+    description: Token for the user
+    required: true
+runs:
+  using: docker
+  image: Dockerfile
